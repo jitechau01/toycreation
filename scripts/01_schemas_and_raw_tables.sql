@@ -8,10 +8,6 @@
      SRC_FILE_NAME (METADATA$FILENAME), SRC_FILE_ROW_NUM, LOAD_TS
    ============================================================================= */
 
--- Optional reset: drop everything this demo creates and start again
--- DROP SCHEMA IF EXISTS SALES_DEV.RAW   CASCADE;
--- DROP SCHEMA IF EXISTS SALES_DEV.AUDIT CASCADE;
-
 CREATE DATABASE IF NOT EXISTS SALES_DEV;
 
 CREATE SCHEMA IF NOT EXISTS SALES_DEV.RAW
